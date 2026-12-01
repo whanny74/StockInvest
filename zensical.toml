@@ -15,6 +15,7 @@ nav = [
   { "모의투자 기록지" = "activities/portfolio-template.md" },
   { "주차별 활동지" = "activities/worksheets.md" },
   { "주식투자 용어집" = "guide/glossary.md" },
+  { "모여라~ 주린이 영상 학습" = "guide/rookie-videos.md" },
   { "1주차 퀴즈 해설" = "quizzes/week01-answers.md" },
   { "2~8주차 퀴즈 해설" = "quizzes/answers.md" },
 ]

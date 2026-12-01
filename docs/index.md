@@ -4,6 +4,7 @@
 
 [1주차 시작하기](weeks/week01-stock-and-company.md){ .md-button .md-button--primary }
 [모의투자 기록지](activities/portfolio-template.md){ .md-button }
+[모여라~ 주린이 영상 학습](guide/rookie-videos.md){ .md-button }
 
 ## 함께 공부하는 방법
 
