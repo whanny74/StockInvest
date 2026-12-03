@@ -1,5 +1,5 @@
 [project]
-site_name = "처음 배우는 주식투자"
+site_name = "우리가족 주식투자 배우기-진미원,김기현,김시현"
 site_url = "https://whanny74.github.io/StockInvest/"
 site_description = "대학생 투자 입문자를 위한 8주 학습 과정"
 nav = [
